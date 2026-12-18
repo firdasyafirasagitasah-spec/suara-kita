@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SuaraKita - Website layanan kritik, saran, dan penilaian layanan.">
+  <title>SuaraKita | Kritik & Saran</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Navigasi utama">
+      <a class="brand" href="#beranda"><span class="brand-mark">S</span><span>Suara<span class="brand-accent">Kita</span></span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka navigasi" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#beranda" class="nav-link active">Beranda</a>
+        <a href="#tentang" class="nav-link">Tentang</a>
+        <a href="#formulir" class="nav-link">Kirim Masukan</a>
+        <a href="#daftar" class="nav-link">Daftar Masukan</a>
+      </div>
+      <a class="nav-cta" href="#formulir">Sampaikan Suaramu <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="beranda">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow"><span class="eyebrow-dot"></span> Ruang untuk setiap pendapat</span>
+          <h1>Suaramu berarti.<br><span>Perubahan dimulai</span><br>dari sini.</h1>
+          <p class="hero-text">Sampaikan kritik, saran, dan penilaianmu dengan mudah. Setiap masukan membantu kami memahami hal yang perlu dipertahankan dan ditingkatkan.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#formulir">Kirim Masukan <span>→</span></a>
+            <a class="text-link" href="#tentang">Kenali SuaraKita <span>↓</span></a>
+          </div>
+          <div class="hero-note"><span class="note-icon">♡</span><span>Didengar dengan terbuka, ditanggapi dengan lebih baik.</span></div>
+        </div>
+
+        <div class="hero-art" aria-label="Ilustrasi pesan dan umpan balik">
+          <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+          <div class="art-card main-art-card">
+            <div class="art-card-top"><span class="mini-avatar">S</span><span class="art-status">Masukan diterima</span><span class="art-dots">•••</span></div>
+            <div class="art-bubble bubble-pink"><span>“</span>Semoga layanan ke depannya semakin baik!</div>
+            <div class="art-reply"><span class="reply-icon">✓</span><div><strong>Terima kasih!</strong><small>Suaramu membantu kami berkembang.</small></div></div>
+            <div class="art-rating"><span>Penilaian layanan</span><strong>★★★★★</strong></div>
+          </div>
+
+          <div class="floating-chip chip-top">✦ Pendapatmu penting</div>
+          <div class="floating-chip chip-bottom"><span class="chip-heart">♥</span> Ruang aman untuk berbagi</div>
+          <span class="art-sparkle sparkle-one">✳</span><span class="art-sparkle sparkle-two">✦</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats-strip">
+      <div class="container stats-grid">
+        <div><strong>Terbuka</strong><span>untuk setiap masukan</span></div>
+        <div><strong>Mudah</strong><span>diakses kapan saja</span></div>
+        <div><strong>Bermakna</strong><span>untuk perbaikan layanan</span></div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="tentang">
+      <div class="container about-grid">
+        <div>
+          <span class="eyebrow">TENTANG SUARAKITA</span>
+          <h2>Tempat sederhana untuk <span>didengar.</span></h2>
+        </div>
+
+        <div class="about-copy">
+          <p>SuaraKita merupakan website simulasi layanan kritik dan saran. Pengunjung dapat menyampaikan pengalaman, memberikan penilaian, serta melihat daftar masukan yang telah dikirim.</p>
+          <p>Website ini dibuat sebagai proyek UAS Pemrograman Web 1 dengan menerapkan HTML, CSS, JavaScript, DOM, event handling, jQuery, dan AJAX.</p>
+        </div>
+      </div>
+
+      <div class="container feature-grid">
+        <article class="feature-card"><span class="feature-icon">✎</span><h3>Bagikan Pendapat</h3><p>Tulis kritik atau saran dengan formulir yang praktis.</p></article>
+        <article class="feature-card"><span class="feature-icon">♡</span><h3>Beri Penilaian</h3><p>Tambahkan rating untuk menggambarkan pengalamanmu.</p></article>
+        <article class="feature-card"><span class="feature-icon">↗</span><h3>Lihat Masukan</h3><p>Data masukan ditampilkan agar mudah ditinjau.</p></article>
+      </div>
+    </section>
+
+    <section class="section form-section" id="formulir">
+      <div class="container form-layout">
+        <div class="section-intro">
+          <span class="eyebrow">KAMI SIAP MENDENGAR</span>
+          <h2>Yuk, sampaikan <span>suaramu.</span></h2>
+          <p>Isi formulir di samping dengan informasi yang sesuai. Kolom bertanda * wajib diisi.</p>
+          <div class="privacy-note"><span>♡</span><div><strong>Masukan yang berarti</strong><small>Gunakan bahasa yang sopan dan jelas agar pesanmu mudah dipahami.</small></div></div>
+        </div>
+
+        <form id="feedbackForm" class="feedback-form" novalidate>
+          <div class="form-heading"><div><span class="form-kicker">FORMULIR MASUKAN</span><h3>Kirim kritik & saran</h3></div><span class="required-note">* Wajib diisi</span></div>
+          <div class="form-row">
+            <div class="form-group"><label for="name">Nama lengkap *</label><input id="name" name="name" type="text" placeholder="Contoh: Putri Ananda" maxlength="60" required></div>
+            <div class="form-group"><label for="email">Alamat email *</label><input id="email" name="email" type="email" placeholder="nama@email.com" required></div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group"><label for="category">Kategori masukan *</label><select id="category" name="category" required><option value="">Pilih kategori</option><option>Pelayanan</option><option>Fasilitas</option><option>Informasi</option><option>Website</option><option>Lainnya</option></select></div>
+            <div class="form-group"><label for="rating">Penilaian layanan *</label><select id="rating" name="rating" required><option value="">Pilih penilaian</option><option value="5">5 - Sangat baik</option><option value="4">4 - Baik</option><option value="3">3 - Cukup</option><option value="2">2 - Kurang</option><option value="1">1 - Sangat kurang</option></select></div>
+          </div>
+          
+          <div class="form-group"><label for="message">Kritik atau saran *</label><textarea id="message" name="message" rows="5" maxlength="500" placeholder="Ceritakan pengalaman atau saran yang ingin kamu sampaikan..." required></textarea><div class="field-meta"><small>Maksimal 500 karakter</small><small id="charCount">0/500</small></div></div>
+          <div id="formMessage" class="form-message" role="status" aria-live="polite"></div>
+          <button type="submit" class="button button-primary submit-button">Kirim Masukan <span>→</span></button>
+        </form>
+      </div>
+    </section>
+
+    <section class="section list-section" id="daftar">
+      <div class="container">
+        <div class="list-heading"><div><span class="eyebrow">SUARA YANG TERKUMPUL</span><h2>Daftar <span>masukan.</span></h2><p>Masukan yang tersimpan pada browser ini akan tampil di bawah.</p></div><button id="toggleData" class="button button-soft" type="button">Sembunyikan daftar <span>↑</span></button></div>
+        <div class="data-tools"><span id="feedbackCount" class="count-label">0 masukan tersimpan</span><button id="loadExamples" class="text-link" type="button">Muat contoh data JSON ↗</button></div>
+        <div id="ajaxStatus" class="ajax-status" role="status" aria-live="polite"></div>
+        <div id="feedbackList" class="feedback-list"><div class="empty-state"><span>♡</span><h3>Belum ada masukan</h3><p>Jadilah yang pertama menyampaikan pendapat.</p></div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand footer-brand" href="#beranda"><span class="brand-mark">S</span><span>Suara<span class="brand-accent">Kita</span></span></a><p>Setiap suara punya arti. © <span id="year"></span> SuaraKita.</p><a href="#beranda" class="back-top">Kembali ke atas ↑</a></div></footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

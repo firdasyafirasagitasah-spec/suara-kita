@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Nadia",
+    "category": "Pelayanan",
+    "rating": 5,
+    "message": "Pelayanannya ramah dan informasinya mudah dipahami."
+  },
+  {
+    "name": "Raka",
+    "category": "Fasilitas",
+    "rating": 4,
+    "message": "Fasilitas sudah cukup baik, semoga kebersihannya terus dijaga."
+  },
+  {
+    "name": "Alya",
+    "category": "Website",
+    "rating": 4,
+    "message": "Tampilan website menarik dan mudah digunakan."
+  }
+]
